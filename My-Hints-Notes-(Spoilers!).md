@@ -16,7 +16,7 @@
     return false;
     }
 
-##### [729 - The Hamming Distance Problem[(http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=670)  
+##### [729 - The Hamming Distance Problem](http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=670)  
     
     bitset<31> binary(number);
     
@@ -72,10 +72,9 @@
 ##### [UVa problem: 1098 - RobotsOnIce](http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3539)  
 
 * Trick is to look at neighbours of neighbours: always take paths that have only 1 path leading out of them  
-* Prune unconnected parts with BFS  
-* Try with meet in the middle and bitsets  
+* Prune unconnected parts with BFS
+* Try with meet in the middle and bitsets   
     
-    bool disconnected() {
         for (int i = 0; i < rows; i++)
             for (int j = 0; j < cols; j++)
                 seen[i][j] = false;
@@ -101,5 +100,4 @@
             for (int j = 0; j < cols; j++)
                 if (!seen[i][j]) 
                     return true;
-        return false;
-    }  
+        return false; 
