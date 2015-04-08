@@ -6,7 +6,7 @@
 
 ##### [10905 - Childrens Game](http://uva.onlinejudge.org/external/109/10905.html)  
 
-    bool comp(string a, string b) {
+    `bool comp(string a, string b) {
     string ab = a + b;
     string ba = b + a;
     
@@ -14,7 +14,7 @@
         return true;
         
     return false;
-    }
+    }`
 
 ##### [729 - The Hamming Distance Problem](http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=670)  
     
